@@ -1,0 +1,16 @@
+{
+  "name": "Birthday Buddy",
+  "short_name": "Birthday Buddy",
+  "description": "Your personal digital birthday assistant, gift planner, and wish manager.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF8FF",
+  "theme_color": "#8B5CF6",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --background: #faf8ff;
+  --foreground: #1e1633;
+  --card: #ffffff;
+  --card-foreground: #1e1633;
+  --muted: #f3effe;
+  --muted-foreground: #6b5f85;
+  --border: #e9e2fb;
+  --accent: #8b5cf6;
+  --accent-soft: #f3e8ff;
+  --accent-pink: #ec4899;
+}
+
+.dark {
+  --background: #110d1b;
+  --foreground: #f5f2ff;
+  --card: #1a1428;
+  --card-foreground: #f5f2ff;
+  --muted: #241c38;
+  --muted-foreground: #a89bc4;
+  --border: #2e2447;
+  --accent: #a78bfa;
+  --accent-soft: #2e1f4d;
+  --accent-pink: #f472b6;
+}
+
+[data-accent="rose"] {
+  --accent: #e11d48;
+  --accent-soft: #ffe4e6;
+}
+
+[data-accent="violet"] {
+  --accent: #7c3aed;
+  --accent-soft: #ede9fe;
+}
+
+[data-accent="indigo"] {
+  --accent: #4f46e5;
+  --accent-soft: #e0e7ff;
+}
+
+[data-accent="emerald"] {
+  --accent: #059669;
+  --accent-soft: #d1fae5;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-6px); }
+}
+
+.animate-float-slow {
+  animation: floatSlow 4s ease-in-out infinite;
+}
+
+@keyframes popIn {
+  0% { opacity: 0; transform: scale(0.96) translateY(6px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+.animate-pop-in {
+  animation: popIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
